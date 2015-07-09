@@ -84,6 +84,9 @@ k번 확장했을 때 최종 capacity는 2^𝑘  왜냐면 한 번 확장할 때
 즉, 1+2+4+...+2^(𝑘−1) = 2^𝑘  
 그럼 2^𝑘는 뭘까? 바로 현재 원소의 개수인 n!  
 따라서 O(n)!
+![Stack 동적 확장이 왜 O(n)일까?](http://i57.tinypic.com/f9m6mq.jpg)
+![Stack 동적 확장이 왜 O(n)일까?](http://i59.tinypic.com/316mfiu.jpg)
+고뇌의 흔적.jpg
 
 * 스택, 어디에 쓸까?
   * 기범 : 중위후위, 미로찾기
@@ -110,7 +113,3 @@ k번 확장했을 때 최종 capacity는 2^𝑘  왜냐면 한 번 확장할 때
       * 희수 : 곱셈에 대한 이해는 쉬운데, 덧셈을 자칫 빼먹을 수 있다.
 
 
-
-![Stack 동적 확장이 왜 O(n)일까?](https://drive.google.com/file/d/0B_6GqL8VHwzGMmxQYnRyQjB4Znc/view?usp=sharing)
-
-![Stack 동적 확장이 왜 O(n)일까?](https://drive.google.com/file/d/0B_6GqL8VHwzGc0xxaDkzTUpZc1k/view?usp=sharing)
