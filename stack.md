@@ -86,7 +86,7 @@ k번 확장했을 때 최종 capacity는 2^𝑘  왜냐면 한 번 확장할 때
 따라서 O(n)!
 ![Stack 동적 확장이 왜 O(n)일까?](http://i57.tinypic.com/f9m6mq.jpg)
 ![Stack 동적 확장이 왜 O(n)일까?](http://i59.tinypic.com/316mfiu.jpg)
-고뇌의 흔적.jpg
+                                                         고뇌의 흔적.jpg
 
 * 스택, 어디에 쓸까?
   * 기범 : 중위후위, 미로찾기
