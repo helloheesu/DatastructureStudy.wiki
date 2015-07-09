@@ -26,5 +26,5 @@ A stack is a finite ordered list in which insertions and deletions are made at o
 # 공유 / 질문
 * '유한'??
 * Array 로 구현하는 것이, Linked list 로 구현하는 것보다 훨씬 유리하다??
-  * 규원 : '스택 - 한 쪽 끝'. Linked list 는 next... Array 경우에는 top 만 관리하면 됨.
+  * 규원 : 스택은 한쪽 끝에서만 삽입선출이 되는 구조이기 때문에 끝만 보면 된다. 이런 스펙은 배열로 구현하는 게 더 효율적이다. top이라는 인덱스만 track하면 되기 때문이다. 또한 연결리스트는 next or prevent node 지정해야하는 문제도 있다. 또한 스택에 얼마나 쌓였는지 알고 싶을 때 배열은 top인덱스만 알면 되는데, 연결리스트는 노드를 계산해야 이슈가 따로 있다.
   * 
