@@ -73,6 +73,7 @@ A stack is a finite ordered list in which insertions and deletions are made at o
   * __종합 : 문도 하나고, 내부 구조도 1차원이라면, 반드시 후입선출이다.__
 * 동적 배열로 스택을 구현할 때, 왜 O(n)일까? 동적으로 '2'배를 하는 것과 관련이 있나? 증명해보자.
   * [ Fundamentals ~ ] 책 119p 수식이 이해가 안 간다. 왜 i가 1부터지?
+  * 질문 정리 : 우리는 동적배열을 이용하는 스택을 쓰고 있어요. n개의 element를 삽입할 때, 시간복잡도와 이유는 무엇인가요??
 * 스택, 어디에 쓸까?
   * 기범 : 중위후위, 미로찾기
   * 규원 : 시스템 스택
