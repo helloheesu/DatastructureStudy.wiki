@@ -44,7 +44,7 @@ A stack is a finite ordered list in which insertions and deletions are made at o
   * stackEmpty : 에러("더 이상 원소가 없습니다");
 
 # 공유 / 질문
-* '유한'??
+* [ ] '유한'??
   * 기범 : element의 개수가 유한개임을 뜻하지 않을까?
   * 희수 : ADT라는 건 추상적인 정의이다. capacity가 유한한지는 구현 방식에 따라 달라지는 문제인데, ADT에서 정의하는 게 맞을까?
   * 규원 : capacity가 유한임을 얘기하지 않을까?
@@ -61,7 +61,7 @@ A stack is a finite ordered list in which insertions and deletions are made at o
   * 규원 : BST는 값에 따라 위치를 지정해주는 것. sort의 느낌이다.
 * 스택이란, 한쪽끝에서, '삽입/삭제'인가? '입력/출력'인가?
   * 희수 : ADT 에서 얘기하는 function에는, constructor / transformer / observer 가 있다. 여기서는 transformer 의 개념을 얘기하는 것 같다.
-* 한쪽 끝 -> 후입선출?
+* [ ] 한쪽 끝 -> 후입선출?
   * 규원 : 스택 2개로 큐를 구현하는 문제가 있다. 선입선출을 구현할 수 있는 것 아닌가?
   * 희수 : 스택 1개만 놓고보면 여전히 후입선출이다. 2개를 모두 종합해서 추상적으로 선입선출을 흉내낸 것 뿐이다.
   * 희수 : 트리나 연결리스트도 한쪽에서 일어나는 것 아닌가?
@@ -71,7 +71,7 @@ A stack is a finite ordered list in which insertions and deletions are made at o
   * 규원 : 들어오는 곳은 하나지만, '저장'은 다르다면?
   * 기범 : 필요성을 따져보자. 이게 어디에 쓰일까?
   * __종합 : 문도 하나고, 내부 구조도 1차원이라면, 반드시 후입선출이다.__
-* 동적 배열로 스택을 구현할 때, 왜 O(n)일까? 동적으로 '2'배를 하는 것과 관련이 있나? 증명해보자.
+* [ ] 동적 배열로 스택을 구현할 때, 왜 O(n)일까? 동적으로 '2'배를 하는 것과 관련이 있나? 증명해보자. (증명해보았으나, 마지막 수식이 깔끔하지 않았다ㅜㅜ)
   * [ Fundamentals ~ ] 책 119p 수식이 이해가 안 간다. 왜 i가 1부터지?
   * 질문 정리 : 우리는 동적배열을 이용하는 스택을 쓰고 있어요. n개의 element를 삽입할 때, 시간복잡도와 이유는 무엇인가요??
 * 스택, 어디에 쓸까?
@@ -79,7 +79,7 @@ A stack is a finite ordered list in which insertions and deletions are made at o
   * 규원 : 시스템 스택
   * 희수 : 브라우저, 포토샵 등의 프로그램에서 히스토리-되돌리기 관리.
   * 희수 : 후입선출 - 최근과 가까운게 중요하다.
-    * 캐쉬의 hit율과도 관련이 있지 않을까?
+    * [ ] 캐쉬의 hit율과도 관련이 있지 않을까?
   * 규원 : 택배, 물품을 쌓을 때.
   * 기범 : 편의점에서 유통기한이 가까운 것을 앞에, 먼 것을 뒤에 둔다. 그런데 이것은 큐인 것 같다.
     * 규원 : 시각적으로는 스택에 가깝기 때문에 헛갈린 것 같다.
