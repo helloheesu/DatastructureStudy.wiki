@@ -19,3 +19,8 @@
 
 
 ### 규원
+
+A stack is a finite ordered list in which insertions and deletions are made at one end called the top.
+스택은 삽입과 선출이 탑이라는  한쪽 끝에서 이루어지는, 순서가 있는 유한리스트입니다.
+
+기본적으로 "createStack"을 만듭니다. 스택은 유한 리스트 이므로 삽입인 push를 전에 top이 full인지 확인을 하고 full이면 에러메세지를 보내고, 아니라면 top자리에 데이터를 넣고, top +=1을 합니다. 선출인 pop 전에 top이 음수인지 확인하고, 음수라면 에러메세지를 보내고, 아니라면 top자리의 데이터를 빼고, top -= 1을 합니다.
