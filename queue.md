@@ -5,19 +5,19 @@
 
 ```java
 class queue{
-int frontPoint =0;
-int endPoint =0;
-LinkedList list;
+    int frontPoint =0;
+    int endPoint =0;
+    LinkedList list;
 
-void input(T){
-list.add(T);
-endPoint++;
-}
+    void input(T){
+        list.add(T);
+        endPoint++;
+    }
 
-T output(){
-list.get(endPoint);
-frontPoint++;
-}
+    T output(){
+        list.get(endPoint);
+        frontPoint++;
+    }
 }
 ```
 ### 태호
