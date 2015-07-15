@@ -1,4 +1,4 @@
-#ADT 이야기해보기
+#ADT 이야기해보기 -> 스스로 정리한 것 남기기
 
 ### 초대손님 경륜
 * 라이브 코딩은 나에게 맞겨라~
@@ -42,3 +42,9 @@ class queue{
 * enqueue 할 때는 rear++하고 삽입! dequeue 할 때는 front 출력하고 front++! 
 * 원형큐에서 주의할 점: 큐가 비었을 때랑 꽉 찼을 때 모두 front==rear일 수 있으므로! 꽉 차겠다 싶으면 미리 늘려주기! 
 * 링크드리스트로 구현하는 경우, 태호처럼 하면 됨..
+
+### 규원
+* A queue is FIFO data structure in which insertions and deletions take place at different two ends, respectively rear and front.
+* 큐는 삽입과 선출이 각각 리어와 프런트라는 자리에서 일어나는 선입선출 자료구조 입니다.
+* 배열로 구현한다고 가정합니다. 먼저, 최대변수갯수를 인자로 받아 큐를 생성하는 함수가 있습니다. 인큐시에 가득찼는지 확인하고, 아닐 경우 (++리어)자리에 데이터를 넣어줍니다. 가득찼을 때는 오류메세지를 보내거나 메모리 공간을 늘일 수 있습니다.
+*(시간 날 때 채우겠슴)
