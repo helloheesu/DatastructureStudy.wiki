@@ -104,7 +104,7 @@ k번 확장했을 때 최종 capacity는 2^𝑘  왜냐면 한 번 확장할 때
     * 규원 : 아까 우리가 얘기한, 문은 하나인데 내부 공간이 일차원이 아닌 예에 해당한다. 조금 널찍하다면, 중간에 들어온 사람이 먼저 나갈 수 있다.
     * 규원 : 한쪽 끝(top)에서 관리한다는 점은 같으므로, 문만 관찰함으로써 capacity와 비교해서 isFull 을 구현할 수 있겠다. (무게가 아니라 사람수를 비교)
 
-### 숙제
+# 숙제
 * 종합 ADT의 명세에 맞춰서 function 모두 구현해오기.
 * 태호/예슬 모두 있을때, 정리를, 파일로 하는 것은 어떤지 의논해보기.
   * distribution, comment 가 편리하다는 장점이 있다.
@@ -128,3 +128,7 @@ k번 확장했을 때 최종 capacity는 2^𝑘  왜냐면 한 번 확장할 때
 
 * 질문들...(질문1) 배열 구현시 IsFull은 어떻게?
     *말록으로 두배
+
+# 문제
+* [splitStack](http://practiceit.cs.washington.edu/problem.jsp?category=University+of+Washington+CSE+143%2FCS2+Sections%2FStacks+and+Queues&problem=stacksandqueues-splitStack)
+* [괄호 짝맞추기](http://interactivepython.org/runestone/static/pythonds/BasicDS/stacks.html#balanced-symbols-a-general-case)
