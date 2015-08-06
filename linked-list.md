@@ -55,3 +55,8 @@
 ![](https://cloud.githubusercontent.com/assets/7741862/9110265/5900dca2-3c77-11e5-9c10-9f994ac8ab3a.jpeg)
 
 * [중복된 요소 제거](http://egloos.zum.com/ryukato/v/948295)
+  * 추가적인 (buffer역할의) 공간 사용 없이?
+    * 시간복잡도 O(n^2).
+    * `for(i=0;i<n;i++) { for(j=i+1;j<n;j++) { 리스트[i]==리스트[j] 라면 리스트[j] 원소를 삭제한다 } }` 
+    * (링크드 리스트임을 가정, i++,j++은 다음원소로 traverse하는 연산(`.next()`)을 의미함.)
+  * 추가 공간 사용이 허락된다면, 시간 복잡도를 줄일 수 있을까?
