@@ -9,8 +9,8 @@
 
 ### 연산
 * createList
-* insertNode
-* deleteNode
+* insertNodeAt(n)
+* deleteNodeAt(n)
 * isEmpty / isFull ?
 
 ### 질문
