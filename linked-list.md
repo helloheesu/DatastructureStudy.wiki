@@ -39,8 +39,7 @@
 -create: Head 같은 레퍼런스를 만든다.
 -insert: 특정 위치에 데이터를 넣는다-> 특정 위치 Head : not ? 조건에 따라 다르게 구현해주면 된다.
 -delete: 특정 위치에 데이터를 삭제한다-> 특정 위치 Head : not ? 조건에 따라 다르게 구현해주면 된다.  
-
-** 스택, 큐와 다르게 데이터가 들어갈 위치를 지정해 주어야 한다. 
+* * 스택, 큐와 다르게 데이터가 들어갈 위치를 지정해 주어야 한다. 
 
 [linked list wikipedia](https://en.wikipedia./wiki/Linked_list)
 
