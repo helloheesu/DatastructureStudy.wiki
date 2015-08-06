@@ -1,5 +1,5 @@
 # ADT 얘기해보기
-(이번엔 사다리타기를 하지 않았다)
+(이번엔 사다리타기를 하지 않았다)(ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ완전 진지한듯) 
 
 ## 희수
 ### 정의 : Array와 비교.
@@ -46,8 +46,7 @@
 -delete: 특정 위치에 데이터를 삭제한다-> 특정 위치 Head : not ? 조건에 따라 다르게 구현해주면 된다.  
 
  스택, 큐와 다르게 데이터가 들어갈 위치를 지정해 주어야 한다. 
-!읽어봅시다!
-[linked list wikipedia](https://en.wikipedia./wiki/Linked_list)
+[참고][linked list wikipedia](https://en.wikipedia./wiki/Linked_list)
 
 
 ## 문제
@@ -61,7 +60,7 @@
     * `for(i=0;i<n;i++) { for(j=i+1;j<n;j++) { 리스트[i]==리스트[j] 라면 리스트[j] 원소를 삭제한다 } }` 
     * (링크드 리스트임을 가정, i++,j++은 다음원소로 traverse하는 연산(`.next()`)을 의미함.)
   * 추가 공간 사용이 허락된다면, 시간 복잡도를 줄일 수 있을까?
-
+규원: [참고][ fastest sorting algorithm for an array of integers ](http://cs.stackexchange.com/questions/18536/what-is-a-the-fastest-sorting-algorithm-for-an-array-of-integers)
 ![](https://cloud.githubusercontent.com/assets/7741862/9112117/a2fbe08a-3c87-11e5-97b0-2913504f8d69.jpeg)
 
 (다음주는, 책을 마저 읽어와서 토론 뒤에 문제를 좀 더 푸는 걸로 -)
