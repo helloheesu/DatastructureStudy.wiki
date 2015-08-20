@@ -6,10 +6,8 @@
 * 같은 점 : 순서가 있는 리스트라는 점에서는 같다.
 * 다른 점 : Array는 물리적 순서(위치)와 논리적 순서가 같다. Linked List는 논리적 순서와 물리적 순서가 같을 필요가 없다.
 * -> 추가 : Array에 비해, 접근은 더 어렵고 삽입/삭제가 용이하다는 점이 빠졌다.
-*
-![](https://cloud.githubusercontent.com/assets/7741862/9377532/e48449f2-4754-11e5-9b9d-a66e7af7d156.png)
-![](https://cloud.githubusercontent.com/assets/7741862/9377514/be8896b8-4754-11e5-9dce-147a42c2ade5.png)
-** (규원) 정리 인덱스접근은 배열의 시간복잡도가 효율적이고, 첫번째자리의 추가/삭제는 연결리스트가 효율적이라다.
+* ![](https://cloud.githubusercontent.com/assets/7741862/9377532/e48449f2-4754-11e5-9b9d-a66e7af7d156.png) ![](https://cloud.githubusercontent.com/assets/7741862/9377514/be8896b8-4754-11e5-9dce-147a42c2ade5.png)
+**  (규원) 정리 인덱스접근은 배열의 시간복잡도가 효율적이고, 첫번째자리의 추가/삭제는 연결리스트가 효율적이라다.
 
 ### 연산
 * createList
