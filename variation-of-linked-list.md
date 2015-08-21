@@ -13,3 +13,9 @@
 # Circular Doubly Linked List
 
 - Doubly Linked List에서 마지막 노드의 포인터가 첫 노드를 가리키는 연결리스트
+
+
+# 희수가 찾은 문제
+- [O(n)만에 링크드리스트 소팅하기](http://www.crazyforcode.com/sort-linked-list-0s-1s-2s/)
+- ![](http://i60.tinypic.com/33beg7n.jpg)
+- ![](http://i57.tinypic.com/euee1l.jpg)
