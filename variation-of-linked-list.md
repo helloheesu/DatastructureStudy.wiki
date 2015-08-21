@@ -17,7 +17,7 @@
 
 # 응용 문제
 - 소수 찾기
-- ![](http://i60.tinypic.com/33beg7n.jpg)
+![](http://i60.tinypic.com/33beg7n.jpg)
 
 - [O(n)만에 링크드리스트 소팅하기](http://www.crazyforcode.com/sort-linked-list-0s-1s-2s/)
-- ![](http://i57.tinypic.com/euee1l.jpg)
+![](http://i57.tinypic.com/euee1l.jpg)
