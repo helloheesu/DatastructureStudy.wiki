@@ -5,3 +5,4 @@
 * [queue](./queue)
 * [linked list](./linked-list)
 * [variation of linked list](./variation-of-linked-list)
+* [tree](./tree)
