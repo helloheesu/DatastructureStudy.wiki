@@ -36,4 +36,4 @@
 - Max Priority Heap : 완전 이진트리를 이용하여 구현.
 
 
-[]url("http://i61.tinypic.com/rvg6s2.jpg")
+![]("http://i61.tinypic.com/rvg6s2.jpg")
