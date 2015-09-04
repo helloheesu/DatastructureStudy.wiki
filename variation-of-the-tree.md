@@ -34,3 +34,6 @@
   - 3,9,7,2,12 순으로 입력이 오면 리스트에 바로 그대로 넣는다(insert) : O(1)
   - pop을 할 때는, 리스트에서 가장 높은 값을 찾아서(O(n)) 뺀다 : O(n)
 - Max Priority Heap : 완전 이진트리를 이용하여 구현.
+
+
+[]url("http://i61.tinypic.com/rvg6s2.jpg")
