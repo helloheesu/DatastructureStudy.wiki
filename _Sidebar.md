@@ -1,11 +1,11 @@
 ### [How To](../wiki)
 
-### [Ordered List](./Ordered-Data-Structure)
+### [Ordered DS](./Ordered-Data-Structure)
 * [stack](./stack)
 * [queue](./queue)
 * [linked list](./linked-list)
 * [variation of linked list](./variation-of-linked-list)
 
-### Unordered List
+### Unordered DS
 * [tree](./tree)
 * [variation of the tree](./variation-of-the-tree)
