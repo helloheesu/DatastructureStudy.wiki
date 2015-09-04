@@ -37,3 +37,7 @@
 
 
 ![](http://i61.tinypic.com/rvg6s2.jpg)
+![preorder & inorder -> postorder](http://i57.tinypic.com/idyo0g.jpg)
+
+##다음 시간까지
+- preorder & inorder 문제 코드로 구현해오기!
