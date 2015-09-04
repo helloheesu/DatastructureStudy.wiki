@@ -1,3 +1,6 @@
+# 기준
+- <b>데이터 삽입 순서 고려
+
 # 종류
 - Array
 - Linked List
