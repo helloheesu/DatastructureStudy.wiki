@@ -35,7 +35,7 @@
   - pop을 할 때는, 리스트에서 가장 높은 값을 찾아서(O(n)) 뺀다 : O(n)
 - Max Priority Heap : 완전 이진트리를 이용하여 구현.
 
-
+## 문제
 ![](http://i61.tinypic.com/rvg6s2.jpg)
 ![preorder & inorder -> postorder](http://i57.tinypic.com/idyo0g.jpg)
 
