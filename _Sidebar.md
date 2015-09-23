@@ -9,3 +9,4 @@
 ### Unordered DS
 * [tree](./tree)
 * [variation of the tree](./variation-of-the-tree)
+* [balanced tree](./Balanced Tree)
