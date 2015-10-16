@@ -35,6 +35,7 @@
 * <b>Q.</b> 희수 : 일반적 재귀와 분할정복을 최소요소의 갯수로 나누는 것은 아닌 것 같다. 요소가 하나인 것도 분할정복일 수 있지 않을까?
 
 ### divide and and conquer / mergesort
+![default](https://cloud.githubusercontent.com/assets/11879870/10536213/69252eaa-7424-11e5-9fa6-2e558c17b5db.jpg)
 
 ## 과제
 * 생각해 볼 문제들
