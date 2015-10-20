@@ -37,10 +37,13 @@
 ### divide and and conquer / mergesort
 ![default](https://cloud.githubusercontent.com/assets/11879870/10536213/69252eaa-7424-11e5-9fa6-2e558c17b5db.jpg)
 
-## 과제
+## 과제1
 * 생각해 볼 문제들
     - loop invariant의 쓰임 : 코드 작성 과정? 코드 증명?
+        * (Kate) "...we use loop invariants to help us understand why an algorithm is correct. ..."
+        * (Kate) induction can contain it.
     - 알고리즘 설계 전략들의 명확한 구분 : 분할 정복과 점진적 접근의 차이 등등
+        * (Kate) compare insertion sort and merge sort.
 
 * 이번주 수업 과제 코드
 
