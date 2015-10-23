@@ -12,5 +12,6 @@
 * [balanced tree](./Balanced Tree)
 
 ### Introduction to Algorithm
+* [[Time Complexity]]
 * [[Hard Problem, Loop invariant, Divide&Conquer, Sort]]
 * [[Divide&Conquer, Merge Sort | Merge Sort]]
