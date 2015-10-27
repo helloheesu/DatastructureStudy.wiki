@@ -4,6 +4,9 @@
 - 월요일 20-21시 : 코드리뷰
 - 금요일 13-14시  : 예습 내용 나누기
 
+#### 참고 - 강의진도표
+![](https://cloud.githubusercontent.com/assets/7741862/10747798/dab09bf6-7c9c-11e5-8927-874bb326a359.png)
+
 # 자구알 스터디 season1 
 ### 참고 사이트 
 - [visuAlgo](http://ko.visualgo.net/)
