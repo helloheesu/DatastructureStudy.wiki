@@ -1,3 +1,4 @@
+기록: 송희
 ### Fibonacci Number 를 다양한 방법으로 생각해보기
 * Recursive / Iterative 
 ![kakaotalk_photo_2015-10-30-14-06-52_3](https://cloud.githubusercontent.com/assets/11879870/10838834/8694354e-7f0f-11e5-8ec9-bcc6d2f63170.jpeg)
