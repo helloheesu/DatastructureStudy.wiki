@@ -21,7 +21,7 @@ int Fibonacci(int n){
     for(i=2; i<=n; i++)
     {
         result=FiboArr[i-1]+FiboArr[i-2];
-        FiboArr[1]=result;
+        FiboArr[i]=result;
     }
     return FiboArr[i-1];
 
