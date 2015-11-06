@@ -5,5 +5,13 @@
 - 기범 질문 : merge할 때 서브트리를 굳이 병합할 필요가 있나? 그냥 트리를 순회하면서 순서대로 배열에 넣어주면 안되나?
 - 기범 질문 : Heap Tree랑 Binary Search Tree랑 다른건가? (-> ㅇㅇ) ![](https://upload.wikimedia.org/wikipedia/commons/6/69/Min-heap.png)
 
+
 ####기범 Quick Sort
-- 
+- 규원 질문 : quick sort 종료 조건이 뭘까? 
+- 규원 질문 : low랑 high 대신 'smallerFinder', 'biggerFinder'라고 표현하는 것이 더 의미상 맞지 않을까?
+- 희수 질문 : quick sort에서 종료 조건을 배열의 길이로 두는 것이 더 낫지 않을까?
+
+
+####다음 시간에는
+- HW#C.3 과제 코드 리뷰
+- Substitution, Recursion Tree, Master Method 복습 및 정리하는 시간. (이거 배운 날 수업에 못들어 오신 분들도 있으니, 그날 수업 들었던 분들이 복습할겸 설명해주는 식으로!) 
