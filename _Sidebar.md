@@ -17,3 +17,4 @@
 * [[Divide&Conquer, Merge Sort | Merge Sort]]
 * [[Fibonacci Number]]
 * [[Fibonacci Divide and Conquer]]
+* [[Heap and Quick Sort]]
