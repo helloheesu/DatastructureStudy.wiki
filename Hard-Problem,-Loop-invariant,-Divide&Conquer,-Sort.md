@@ -6,7 +6,8 @@
 * <b>Q.</b> 어떤 상황에 Merge sort, Heap sort를 쓸까?
 * <b>!.</b>merge sort가 insertion sort보다 빠를 것 같다.
     - 규원 : 일반적으로 입력이 적을 땐 삽입 정렬이, 클 땐 병합 정렬이 빠르다고 합니다.
-    - 여기다 이렇게 코멘트 달아도 되나요? merge sort는 일반적으로 linked list의 정렬에 많이 쓰입니다. linked list의 특성상 random access가 불가능한데, 이 때문에 다른 정렬 방법을 적용하기가 쉽지않기 때문이죠. linked list를 대상으로 빠른 정렬이 필요하다면 merge sort를 쓰는게 좋은 선택이라고 할 수 있습니다(merge sort는 linked list에 대해서도 O(nlog n)이 보장됩니다). [이 링크](http://www.geeksforgeeks.org/merge-sort-for-linked-list/)가 정리가 잘 되어 있으니 참고하시는 것도 좋을 듯.
+    - @jwvg0425 : merge sort는 일반적으로 linked list의 정렬에 많이 쓰입니다. linked list의 특성상 random access가 불가능한데, 이 때문에 다른 정렬 방법을 적용하기가 쉽지않기 때문이죠. linked list를 대상으로 빠른 정렬이 필요하다면 merge sort를 쓰는게 좋은 선택이라고 할 수 있습니다(merge sort는 linked list에 대해서도 O(nlog n)이 보장됩니다). [이 링크](http://www.geeksforgeeks.org/merge-sort-for-linked-list/)가 정리가 잘 되어 있으니 참고하시는 것도 좋을 듯.
+      - 네 현욱님 코멘트 당연히 됩니다. 오히려 땡큐지!
 
 ### 기범
 * insertion sort.java 같이 코드리뷰 
