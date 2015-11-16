@@ -27,6 +27,24 @@
 
 
 # Quick Sort
-![img_1017](https://cloud.githubusercontent.com/assets/5011544/11180429/17bd83a4-8c9e-11e5-83ec-c2fdcc8ad59b.jpg)
-![img_1018](https://cloud.githubusercontent.com/assets/5011544/11180430/17e0c224-8c9e-11e5-90a5-867966f69619.jpg)
-![img_1019](https://cloud.githubusercontent.com/assets/5011544/11180431/17e9a754-8c9e-11e5-96a5-f2198e0e782b.jpg)
+![kiboom_quicksort](https://cloud.githubusercontent.com/assets/5011544/11180431/17e9a754-8c9e-11e5-96a5-f2198e0e782b.jpg)
+![heesu_quicksort](https://cloud.githubusercontent.com/assets/5011544/11180430/17e0c224-8c9e-11e5-90a5-867966f69619.jpg)
+
+* 지난 시간에 기범이 공유한 퀵 소트와, 우리가 수업시간에 배울 퀵 소트가 다르다.
+  * 그래서 각 방식에 대해 서로 remind.
+  * 기범 - 지난 방식 공유 (앞 사진) / 희수 - 강의 자료 방식 공유 (뒷 사진)
+* merge sort 와 quick sort 비교.
+  * 둘 다 divide & conquer 전략인데, 주요 부분이 다르다.
+  * 그 '주요 부분'이 Divide / Conquer / Combine 중 무엇에 해당하는지 논의.
+  * 기범 / 채영 : pivot 을 찾아 적절한 위치로 정렬하는 과정이 있으므로, conquer가 아닐까?
+  * 희수 : pivot 을 정해 두 subArray를 나누는 전략을 정하는 단계이므로, divide가 아닐까?
+
+* 논의 후 결론   
+
+|         | 정의                                                               | merge sort                                      | 시간 복잡도 | quick sort                                                                          | 시간 복잡도                                  |
+|---------|--------------------------------------------------------------------|-------------------------------------------------|-------------|-------------------------------------------------------------------------------------|----------------------------------------------|
+| divide  | how to define subArray                                             | 두 부분 배열로 등분                             | O(1)        | pivot 을 정하고, pivot을 적절한 위치로 옮긴 후  pivot 앞 뒤를 각각 부분 배열로 할당 | O(n)                                         |
+| conquer | how to get every subArray sorted                                   | 두 부분 배열에 대해 재귀적으로 함수 호출        | 2 * T(n/2)  | 두 부분 배열에 대해 재귀적으로 함수 호출                                            | - best : 2 * T(n/2)  - worst : T(n-1) + T(0) |
+| combine | how to sort whole array,  using subarrays which is already sorted  | 정렬된 두 부분 배열을 합치면서 전체 배열을 정렬 | O(n)        | nothing to do                                                                       | T(0) = O(1)                                  |
+
+![sort by divide and conquer](https://cloud.githubusercontent.com/assets/5011544/11180429/17bd83a4-8c9e-11e5-83ec-c2fdcc8ad59b.jpg)
