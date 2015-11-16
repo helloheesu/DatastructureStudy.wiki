@@ -24,3 +24,9 @@
 #다음 시간에는
 - HW#C.3 과제 코드 리뷰
 - Substitution, Recursion Tree, Master Method 복습 및 정리하는 시간. (이거 배운 날 수업에 못들어 오신 분들도 있으니, 그날 수업 들었던 분들이 복습할겸 설명해주는 식으로!) 
+
+
+# Quick Sort
+![img_1017](https://cloud.githubusercontent.com/assets/5011544/11180429/17bd83a4-8c9e-11e5-83ec-c2fdcc8ad59b.jpg)
+![img_1018](https://cloud.githubusercontent.com/assets/5011544/11180430/17e0c224-8c9e-11e5-90a5-867966f69619.jpg)
+![img_1019](https://cloud.githubusercontent.com/assets/5011544/11180431/17e9a754-8c9e-11e5-96a5-f2198e0e782b.jpg)
