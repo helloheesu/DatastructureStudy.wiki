@@ -4,6 +4,9 @@
 - 월요일 20-21시 : 코드리뷰
 - 금요일 13-14시  : 예습 내용 나누기
 
+#### 참고사이트
+- [그냥 누가 멋진 사이트 만들어서 블로깅하고 있음](http://typeocaml.com/tag/heap)
+
 #### 참고 - 강의진도표
 ![](https://cloud.githubusercontent.com/assets/7741862/10747798/dab09bf6-7c9c-11e5-8927-874bb326a359.png)
 
