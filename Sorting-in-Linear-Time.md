@@ -13,4 +13,11 @@
 - Q. decision tree의 용도
 
 ## 규원
-- ()
+* Comparison Sort VS Sorting in Linear time
+- comparison
+    - 예시로 merge, heap, quick, insert, select이 있엇습니다.
+    - 오메가 오프 nlgn입니다. -> decision tree로 증명
+- Sorting in Linear time : tradeoff! 메모리를 좀 쓰는 대신 시간이 빨라집니다.
+* counting sort: 서로 구별되는 값들이 몇개 있는지 세는 아이디어
+    - [Stable Algorithm](http://stackoverflow.com/questions/1517793/stability-in-sorting-algorithms) 특성 
+* radix sort: counting sort를 기준에 따라 여러번
