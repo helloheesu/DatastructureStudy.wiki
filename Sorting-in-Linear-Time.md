@@ -21,3 +21,4 @@
 * counting sort: 서로 구별되는 값들이 몇개 있는지 세는 아이디어
     - [Stable Algorithm](http://stackoverflow.com/questions/1517793/stability-in-sorting-algorithms) 특성 
 * radix sort: counting sort를 기준에 따라 여러번
+* Bucket sort: 여러 묶음으로 
