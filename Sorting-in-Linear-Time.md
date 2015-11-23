@@ -11,7 +11,7 @@
 
 ## 송희
 - Q. decision tree의 용도
-
+    - comparisons 방식 정렬 알고리즘을 증명하는 데 사용.
 ## 규원
 * Comparison Sort VS Sorting in Linear time
 - comparison
