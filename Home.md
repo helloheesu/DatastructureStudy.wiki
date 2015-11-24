@@ -5,6 +5,7 @@
 - 금요일 13-14시  : 예습 내용 나누기
 
 #### 참고사이트
+- [Introduction to Algorithm Solution Ref](http://clrs.skanev.com/about.html)
 - [그냥 누가 멋진 사이트 만들어서 블로깅하고 있음](http://typeocaml.com/tag/heap)
 
 #### 참고 - 강의진도표
